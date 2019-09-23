@@ -15,3 +15,5 @@ GitHub's Awesome Public Datasets: https://github.com/awesomedata/awesome-public-
 
 19 places to find free data: https://www.springboard.com/blog/free-public-data-sets-data-science-project/
 
+Here is a website that I found with some ideas:
+https://engineering.eckovation.com/python-project-ideas/
